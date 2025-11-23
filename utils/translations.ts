@@ -1,0 +1,50 @@
+export type Language = 'ja' | 'en';
+
+export const translations = {
+  ja: {
+    appTitle: "Memento Grid",
+    appSubtitle: "「残りの人生」を可視化する",
+    dobLabel: "生年月日を入力してください",
+    submitBtn: "人生を始める",
+    privacyMsg: "データはブラウザ内にのみ保存され、外部には送信されません。",
+    quote: "「死を覚悟することは、人生で重要な決断を下すための最も重要なツールだ。外部からの期待、プライド、恥や失敗への恐れ...これらは死を前にすれば消え去り、真に重要なことだけが残る。」",
+    quoteAuthor: "— スティーブ・ジョブズ",
+    headerUsage: "消化率",
+    headerRemaining: "残り時間 (秒)",
+    resetConfirm: "すべてのデータをリセットしますか？",
+    legendPast: "過去 (すでに生きた週)",
+    legendCurrent: "現在 (今週)",
+    legendFuture: "未来 (残りの人生)",
+    modalAgeWeek: (years: number, weeks: number) => `${years}歳 ${weeks}週目`,
+    modalId: "Week ID",
+    modalPrompt: "この週は何をしていましたか？または、何をする予定ですか？",
+    modalPlaceholder: "人生の時間は刻一刻と過ぎています...",
+    cancelBtn: "キャンセル",
+    saveBtn: "保存する",
+    tooltipNote: "メモ",
+    tooltipWeek: (years: number, weeks: number) => `${years}歳 ${weeks}週目`
+  },
+  en: {
+    appTitle: "Memento Grid",
+    appSubtitle: "Visualize Your Remaining Life",
+    dobLabel: "Enter your date of birth",
+    submitBtn: "Start My Life",
+    privacyMsg: "Data is stored locally in your browser and is never sent externally.",
+    quote: "Remembering that I'll be dead soon is the most important tool I've ever encountered to help me make the big choices in life. Because almost everything — all external expectations, all pride, all fear of embarrassment or failure — these things just fall away in the face of death, leaving only what is truly important.",
+    quoteAuthor: "— Steve Jobs",
+    headerUsage: "USED",
+    headerRemaining: "REMAINING (SEC)",
+    resetConfirm: "Are you sure you want to reset all data?",
+    legendPast: "Past (Weeks Lived)",
+    legendCurrent: "Current (This Week)",
+    legendFuture: "Future (Remaining)",
+    modalAgeWeek: (years: number, weeks: number) => `Age ${years}, Week ${weeks}`,
+    modalId: "Week ID",
+    modalPrompt: "What did you do this week? Or what do you plan to do?",
+    modalPlaceholder: "Time is ticking...",
+    cancelBtn: "Cancel",
+    saveBtn: "Save",
+    tooltipNote: "Note",
+    tooltipWeek: (years: number, weeks: number) => `Age ${years}, Week ${weeks}`
+  }
+};
